@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      *{
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+      }
+      ul,li{
+          list-style: none;
+      }
+      a{
+          color: #333;
+          text-decoration: none;
+      }
+      ul,li{
+        width: 800px;
+        margin: auto ;
+        background-color: darkgray;
+      }
+      .navi>ul{
+        display: flex;
+      }
+      .navi>ul>li{
+        width: calc(100%/4);
+        background-color: aqua;
+      }
+      .navi>ul>li>a{
+        /* display : block 설정해야 width값 적용 가능 */
+        display: block;
+        width: 100%;
+        text-align: center;
+        color: #fff;
+        padding: 10px;
+        background-color: blue;
+      }
+      /* hover : 마우스를 갖다댔을 때 색깔 변경 */
+      .navi>ul>li>a:hover{
+        color: #000;
+        background-color: cornflowerblue;
+      }
+      /* focus : 마우스로 클릭했을 때 색깔 변경 */
+      .navi>ul>li>a:focus{
+        background-color: #333;
+      }
+      .navi>ul>li>a:visited{
+        color: #fff;
+        text-decoration: underline;
+      }
+      /* active : 마우스로 클릭했을 때 색깔 변경 */
+      .navi>ul>li>a:active{
+        background-color: lightpink;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navi">
+        <ul>
+          <li><a href="#">이용 안내</a></li>
+          <li><a href="#">객실 소개</a></li>
+          <li><a href="#">예약 방법 및 요금</a></li>
+          <li><a href="#">예약하기</a></li>
+        </ul>
+      </nav>
+    </div>
+  </body>
+</html>

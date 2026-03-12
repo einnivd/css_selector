@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>고급선택자_속성선택자</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      ul,
+      li {
+        list-style: none;
+      }
+      a {
+        text-decoration: none;
+      }
+      ul {
+        width: 600px;
+        display: flex;
+        background-color: burlywood;
+        padding: 10px;
+        gap: 10px;
+        text-align: center;
+      }
+      ul > li {
+        width: calc(100% / 5);
+        background-color: cadetblue;
+        padding: 10px 0;
+      }
+      /* [속성] */
+      /* a 안의 속성 href만 선택 : a[href] */
+      a[href] {
+        background-color: blueviolet;
+        color: #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <ul>
+      <li><a>메인메뉴:</a></li>
+      <li><a href="#">메뉴1</a></li>
+      <li><a href="#">메뉴2</a></li>
+      <li><a href="#">메뉴3</a></li>
+      <li><a href="#">메뉴4</a></li>
+    </ul>
+  </body>
+</html>
